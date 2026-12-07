@@ -36,8 +36,8 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("orca-ide_${pkgver}_amd64.deb")
 source=(
-  "orca-ide_${pkgver}_amd64.deb::https://github.com/stablyai/orca/releases/download/v${pkgver}/orca-ide_${pkgver}_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/stablyai/orca/v${pkgver}/LICENSE"
+  "orca-ide_${pkgver}_amd64.deb::https://github.com/stablyai/orca/releases/download/v1.4.294/orca-ide_1.4.294_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/stablyai/orca/v1.4.294/LICENSE"
 )
 sha256sums=(
   '7069c3ee58898882fab3e432d1cb258b58569549c80908f4fb517f1a2dd5bf21'
