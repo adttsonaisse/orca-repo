@@ -2,7 +2,7 @@
 # Repack dari .deb resmi upstream. Tidak memakai debtap dan tidak build dari source.
 
 pkgname=orca-ide-bin
-pkgver=1.4.308
+pkgver=1.4.309
 pkgrel=1
 pkgdesc='Orca IDE — run a fleet of coding agents from desktop, mobile, and remote runtime (repack dari .deb resmi Orca)'
 arch=('x86_64')
@@ -36,11 +36,11 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("orca-ide_${pkgver}_amd64.deb")
 source=(
-  "orca-ide_${pkgver}_amd64.deb::https://github.com/stablyai/orca/releases/download/v1.4.308/orca-ide_1.4.308_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/stablyai/orca/v1.4.308/LICENSE"
+  "orca-ide_${pkgver}_amd64.deb::https://github.com/stablyai/orca/releases/download/v1.4.309/orca-ide_1.4.309_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/stablyai/orca/v1.4.309/LICENSE"
 )
 sha256sums=(
-  '4480f133db20cf7234c89223e897d205e699e66b5adaea70f20c85f18e328e0a'
+  '62007ff0f139d74422ca12ca1e4c4ba72d8c7cbe3f28aa8faa89cf21420fc12b'
   'ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3'
 )
 
